@@ -7,26 +7,26 @@ description = "Dynamic colors from wallpaper"
 variant = "dark"
 
 [colors.core]
-background = "#13111A"
-foreground = "#B1A1A6"
-secondary_background = "#39333C"
-border = "#695B60"
-accent = "#3E3C2A"
+background = "#0D1419"
+foreground = "#BDBCC9"
+secondary_background = "#0D111F"
+border = "#71717C"
+accent = "#7CA49B"
 
 [colors.accents]
-blue = "#3E3C2A"
-green = "#4C2919"
-magenta = "#948976"
-orange = "#B39B4F"
-purple = "#948976"
-red = "#CA8879"
-yellow = "#B39B4F"
-cyan = "#493D41"
+blue = "#7CA49B"
+green = "#5E4F65"
+magenta = "#3D553E"
+orange = "#4CAAD6"
+purple = "#3D553E"
+red = "#A7828F"
+yellow = "#4CAAD6"
+cyan = "#6F6F7A"
 
 [colors.list.item.selection]
-background = { name = "#3E3C2A", opacity = 0.3 }
-secondary_background = "#695B60"
-foreground = "#3E3C2A"
+background = { name = "#7CA49B", opacity = 0.3 }
+secondary_background = "#71717C"
+foreground = "#7CA49B"
 
 [colors.list.item.hover]
-background = { name = "#3E3C2A", opacity = 0.15 }
+background = { name = "#7CA49B", opacity = 0.15 }
