@@ -64,7 +64,7 @@ immutability=1
 plugin=plasmusic-toolbar
 
 [Containments][224][Applets][229][Configuration]
-popupHeight=464
+popupHeight=184
 popupWidth=300
 
 [Containments][224][Applets][229][Configuration][General]
@@ -234,11 +234,19 @@ immutability=1
 plugin=org.kde.plasma.digitalclock
 
 [Containments][224][Applets][247][Configuration]
-popupHeight=400
+popupHeight=451
 popupWidth=560
 
+[Containments][224][Applets][252]
+immutability=1
+plugin=org.kde.plasma.icon
+
+[Containments][224][Applets][252][Configuration]
+localPath=/home/taubut/.local/share/plasma_icons/org.kde.dolphin (1).desktop
+url=file:///usr/share/applications/org.kde.dolphin.desktop
+
 [Containments][224][General]
-AppletOrder=226;225;227;228;229;230;231;232;233;247
+AppletOrder=226;225;227;228;229;230;231;232;233;247;252
 
 [Containments][4][Wallpaper][org.kde.image][General]
 Image=/usr/share/wallpapers/cachyos-wallpapers/north.png
@@ -265,9 +273,9 @@ DialogHeight=702
 DialogWidth=1073
 
 [Containments][45][General]
-changedPositions={"desktop:/Animal Crossing Woolly World.desktop":["2560x1440,1440x2560","1","0"],"desktop:/RestedXP Re-Encrypt.desktop":["2560x1440,1440x2560","4","0"],"desktop:/Yoshi - Test Town.desktop":["2560x1440,1440x2560","3","0"],"desktop:/Yoshi - Winter Test Town.desktop":["2560x1440,1440x2560","2","0"]}
+changedPositions={"desktop:/Animal Crossing Woolly World.desktop":["1440x2560,2560x1440","1","0"],"desktop:/RestedXP Re-Encrypt.desktop":["1440x2560,2560x1440","4","0"],"desktop:/Yoshi - Test Town.desktop":["1440x2560,2560x1440","3","0"],"desktop:/Yoshi - Winter Test Town.desktop":["1440x2560,2560x1440","2","0"]}
 lastResolution=2560x1440
-positions={"1440x2560":["3","13","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/AzerothSkate.desktop","0","0"],"2560x1440":["1","10","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/AzerothSkate.desktop","0","0"]}
+positions={"1440x2560":["3","13","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/AzerothSkate.desktop","0","0"],"2560x1440":["1","10","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/AzerothSkate.desktop","0","0","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/Animal Crossing Woolly World.desktop","1","0"]}
 sortMode=-1
 
 [Containments][45][Wallpaper][com.github.catsout.wallpaperEngineKde][General]
@@ -334,5 +342,5 @@ skipBackwardControlInPanel=false
 skipForwardControlInPanel=false
 
 [ScreenMapping]
-itemsOnDisabledScreens=0,1e763955-a2ab-4a7b-8eca-a6d28d48c61a,20,file:///home/taubut/Pictures/Wallpapers/archbtw.png,file:///home/taubut/Pictures/Wallpapers/archbtw_vert.png,file:///home/taubut/Pictures/Wallpapers/721785.jpg,file:///home/taubut/Pictures/Wallpapers/Catppuccin,file:///home/taubut/Pictures/Wallpapers/softgrung.png,file:///home/taubut/Pictures/Wallpapers/boston.jpg,file:///home/taubut/Pictures/Wallpapers/AlpineGlowKitzbühel1.jpg,file:///home/taubut/Pictures/Wallpapers/aurora-macchiato.webp,file:///home/taubut/Pictures/Wallpapers/1014616-macchiato.png,file:///home/taubut/Pictures/Wallpapers/1014616.png,file:///home/taubut/Pictures/Wallpapers/catarch.png,file:///home/taubut/Pictures/Wallpapers/1011549.png,file:///home/taubut/Pictures/Wallpapers/robot_kong.jpeg,file:///home/taubut/Pictures/Wallpapers/Early Morning After a Storm at Sea.jpg,file:///home/taubut/Pictures/Wallpapers/archbtw.jpg,file:///home/taubut/Pictures/Wallpapers/aurora.webp,file:///home/taubut/Pictures/Wallpapers/Hudson River.jpg,file:///home/taubut/Pictures/Wallpapers/celestial_nightscape.png,file:///home/taubut/Pictures/Wallpapers/archbtw_2560x1440_catppuccin.png,file:///home/taubut/Pictures/Wallpapers/Alpine Glow Kitzbühel
+itemsOnDisabledScreens=0,1e763955-a2ab-4a7b-8eca-a6d28d48c61a,20,file:///home/taubut/Pictures/Wallpapers/1014616.png,file:///home/taubut/Pictures/Wallpapers/aurora.webp,file:///home/taubut/Pictures/Wallpapers/AlpineGlowKitzbühel1.jpg,file:///home/taubut/Pictures/Wallpapers/Early Morning After a Storm at Sea.jpg,file:///home/taubut/Pictures/Wallpapers/celestial_nightscape.png,file:///home/taubut/Pictures/Wallpapers/catarch.png,file:///home/taubut/Pictures/Wallpapers/archbtw_vert.png,file:///home/taubut/Pictures/Wallpapers/robot_kong.jpeg,file:///home/taubut/Pictures/Wallpapers/archbtw.png,file:///home/taubut/Pictures/Wallpapers/Hudson River.jpg,file:///home/taubut/Pictures/Wallpapers/boston.jpg,file:///home/taubut/Pictures/Wallpapers/archbtw.jpg,file:///home/taubut/Pictures/Wallpapers/softgrung.png,file:///home/taubut/Pictures/Wallpapers/Alpine Glow Kitzbühel,file:///home/taubut/Pictures/Wallpapers/1011549.png,file:///home/taubut/Pictures/Wallpapers/Catppuccin,file:///home/taubut/Pictures/Wallpapers/1014616-macchiato.png,file:///home/taubut/Pictures/Wallpapers/721785.jpg,file:///home/taubut/Pictures/Wallpapers/archbtw_2560x1440_catppuccin.png,file:///home/taubut/Pictures/Wallpapers/aurora-macchiato.webp
 screenMapping=
