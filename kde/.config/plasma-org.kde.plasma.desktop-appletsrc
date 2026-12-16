@@ -101,7 +101,7 @@ DialogWidth=1073
 [Containments][45][General]
 changedPositions={"desktop:/Animal Crossing Woolly World.desktop":["2560x1440,1440x2560","1","0"],"desktop:/RestedXP Re-Encrypt.desktop":["2560x1440,1440x2560","4","0"],"desktop:/Yoshi - Test Town.desktop":["2560x1440,1440x2560","3","0"],"desktop:/Yoshi - Winter Test Town.desktop":["2560x1440,1440x2560","2","0"]}
 lastResolution=2560x1440
-positions={"1440x2560":["3","13","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/AzerothSkate.desktop","0","0"],"2560x1440":["1","13","desktop:/AzerothSkate.desktop","0","0","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/RestedXP Re-Encrypt.desktop","4","0"]}
+positions={"1440x2560":["3","13","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/RestedXP Re-Encrypt.desktop","4","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/AzerothSkate.desktop","0","0"],"2560x1440":["1","10","desktop:/AzerothSkate.desktop","0","0","desktop:/Yoshi - Winter Test Town.desktop","2","0","desktop:/Animal Crossing Woolly World.desktop","1","0","desktop:/Yoshi - Test Town.desktop","3","0","desktop:/RestedXP Re-Encrypt.desktop","4","0"]}
 sortMode=-1
 
 [Containments][45][Wallpaper][com.github.catsout.wallpaperEngineKde][General]
