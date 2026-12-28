@@ -123,6 +123,7 @@ SlidePaths=/usr/share/wallpapers/
 
 [Containments][46]
 ItemGeometries-1440x2560=
+ItemGeometriesHorizontal=
 ItemGeometriesVertical=
 activityId=1e763955-a2ab-4a7b-8eca-a6d28d48c61a
 formfactor=0
